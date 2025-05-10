@@ -1,7 +1,3 @@
-
-<p align="center">
-  <img src="static/images/logo.png" alt="Rasaalaya Logo" width="120"/>
-</p>
 <h1 align="center">🗂️ Rasaalaya Wiki</h1>
 <p align="center">🍽️ Your go-to Flask-powered restaurant listing & ordering platform</p>
 
